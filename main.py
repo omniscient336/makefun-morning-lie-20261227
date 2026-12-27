@@ -1,4 +1,8 @@
-"""One sentence: the lie you tell yourself every morning."""
+"""One sentence: the lie you tell yourself every morning.
+
+Revised after a local run: the raccoon-expert ending beat the breakfast
+draft because the specific minutes make the lie recognizable.
+"""
 
 import os
 
